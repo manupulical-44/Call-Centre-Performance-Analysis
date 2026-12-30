@@ -53,24 +53,25 @@ These datasets support the dashboard's reporting and analysis.
 
 ## Dashboard Screenshots
 
-### Executive Summary
-![Executive Summary](Screenshots/Executive_Summary.png)
+## Power BI Dashboard Preview
 
-### Department Analysis
-![Department Analysis](Screenshots/Department.png)
+### 1. Executive Summary
+![Executive Summary](Executive_Summary.png)
 
-### Team Report
-![Team Report](Screenshots/Team_Report.png)
+### 2. Department Analysis
+![Department Analysis](Department.png)
 
-### Weekly Performance
-![Weekly Performance](Screenshots/Weekly_Performance.png)
+### 3. Team Level Analysis
+![Team Level Analysis](Team_Level_Analysis.png)
 
-### Trends Analysis
-![Trends Analysis](Screenshots/Trends_Analysis.png)
+### 4. Team Report
+![Team Report](Team_Report.png)
 
-### Team-Level Analysis
-![Team-Level Analysis](Screenshots/Team_Level_Analysis.png)
+### 5. Trends Analysis
+![Trends Analysis](Trends_Analysis.png)
 
+### 6. Weekly Performance
+![Weekly Performance](Weekly_Performance.png)
 ## Project Files
 
 - `Call_Centre_Dashboard.pbix` – Power BI dashboard file.
